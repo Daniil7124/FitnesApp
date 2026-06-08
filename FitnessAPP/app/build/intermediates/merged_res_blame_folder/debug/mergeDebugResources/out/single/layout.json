@@ -1,0 +1,50 @@
+[
+    {
+        "merged": "/Users/goha46/.gradle/daemon/8.10.2/com.example.fitnessapp-mergeDebugResources-58:/layout/item_history.xml",
+        "source": "/Users/goha46/.gradle/daemon/8.10.2/com.example.fitnessapp-main-61:/layout/item_history.xml"
+    },
+    {
+        "merged": "/Users/goha46/.gradle/daemon/8.10.2/com.example.fitnessapp-mergeDebugResources-58:/layout/item_plan.xml",
+        "source": "/Users/goha46/.gradle/daemon/8.10.2/com.example.fitnessapp-main-61:/layout/item_plan.xml"
+    },
+    {
+        "merged": "/Users/goha46/.gradle/daemon/8.10.2/com.example.fitnessapp-mergeDebugResources-58:/layout/item_exercise.xml",
+        "source": "/Users/goha46/.gradle/daemon/8.10.2/com.example.fitnessapp-main-61:/layout/item_exercise.xml"
+    },
+    {
+        "merged": "/Users/goha46/.gradle/daemon/8.10.2/com.example.fitnessapp-mergeDebugResources-58:/layout/dialog_add_exercise.xml",
+        "source": "/Users/goha46/.gradle/daemon/8.10.2/com.example.fitnessapp-main-61:/layout/dialog_add_exercise.xml"
+    },
+    {
+        "merged": "/Users/goha46/.gradle/daemon/8.10.2/com.example.fitnessapp-mergeDebugResources-58:/layout/activity_main.xml",
+        "source": "/Users/goha46/.gradle/daemon/8.10.2/com.example.fitnessapp-main-61:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/Users/goha46/.gradle/daemon/8.10.2/com.example.fitnessapp-mergeDebugResources-58:/layout/fragment_auth.xml",
+        "source": "/Users/goha46/.gradle/daemon/8.10.2/com.example.fitnessapp-main-61:/layout/fragment_auth.xml"
+    },
+    {
+        "merged": "com.example.fitnessapp-mergeDebugResources-58:/layout/activity_video_player.xml",
+        "source": "com.example.fitnessapp-main-61:/layout/activity_video_player.xml"
+    },
+    {
+        "merged": "/Users/goha46/.gradle/daemon/8.10.2/com.example.fitnessapp-mergeDebugResources-58:/layout/fragment_create_plan.xml",
+        "source": "/Users/goha46/.gradle/daemon/8.10.2/com.example.fitnessapp-main-61:/layout/fragment_create_plan.xml"
+    },
+    {
+        "merged": "/Users/goha46/.gradle/daemon/8.10.2/com.example.fitnessapp-mergeDebugResources-58:/layout/fragment_history.xml",
+        "source": "/Users/goha46/.gradle/daemon/8.10.2/com.example.fitnessapp-main-61:/layout/fragment_history.xml"
+    },
+    {
+        "merged": "/Users/goha46/.gradle/daemon/8.10.2/com.example.fitnessapp-mergeDebugResources-58:/layout/fragment_profile.xml",
+        "source": "/Users/goha46/.gradle/daemon/8.10.2/com.example.fitnessapp-main-61:/layout/fragment_profile.xml"
+    },
+    {
+        "merged": "/Users/goha46/.gradle/daemon/8.10.2/com.example.fitnessapp-mergeDebugResources-58:/layout/fragment_diary.xml",
+        "source": "/Users/goha46/.gradle/daemon/8.10.2/com.example.fitnessapp-main-61:/layout/fragment_diary.xml"
+    },
+    {
+        "merged": "/Users/goha46/.gradle/daemon/8.10.2/com.example.fitnessapp-mergeDebugResources-58:/layout/fragment_plans.xml",
+        "source": "/Users/goha46/.gradle/daemon/8.10.2/com.example.fitnessapp-main-61:/layout/fragment_plans.xml"
+    }
+]

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gcm_defaultSenderId" translatable="false">862101508350</string>
+    <string name="google_api_key" translatable="false">AIzaSyDTmmC1cCEULPBnVgB_9Ri7xUB50uCIwSk</string>
+    <string name="google_app_id" translatable="false">1:862101508350:android:3f894164fa4100a5ddd5af</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyDTmmC1cCEULPBnVgB_9Ri7xUB50uCIwSk</string>
+    <string name="google_storage_bucket" translatable="false">dbfitnessapp.firebasestorage.app</string>
+    <string name="project_id" translatable="false">dbfitnessapp</string>
+</resources>
